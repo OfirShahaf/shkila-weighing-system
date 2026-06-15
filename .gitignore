@@ -34,3 +34,10 @@ obj/
 
 # Optional local runtime files
 *.pid
+
+
+
+# Local server run experiments
+server/run_server_forever.bat
+server/start_shkila_server.ps1
+server/start_shkila_server_bg.bat
