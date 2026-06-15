@@ -1,0 +1,221 @@
+/* פונט אחיד בכל המסך – כמו "פונט של dropdown" (System UI) */
+:root {
+  --font: Arial, sans-serif;
+  --green: #16a34a;
+  --border: #d6dbe3;
+  --bg: #f3f4f6;
+
+  /* ✅ קבוע אחד שמאזן את המרכז */
+  --weigh-btn-width: 96px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  background: var(--bg);
+}
+
+button,
+select,
+option,
+input {
+  font-family: var(--font);
+  font-size: 18px; /* טאבלט/מגע */
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 18px;
+}
+
+.card {
+  width: min(520px, 95vw);
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 18px;
+}
+
+/* משקל עליון */
+.weightHeader {
+  padding: 8px 0 16px 0;
+  border-bottom: 1px solid #edf0f5;
+  margin-bottom: 14px;
+}
+
+/* חשוב: כדי ש-KG יהיה משמאל למספר גם בממשק RTL */
+.weightRow {
+  direction: ltr;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.weightCenter {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 8px;
+}
+
+/* ✅ במקום 90px "בערך", זה תמיד בדיוק כמו הכפתור */
+.weightSpacer {
+  width: var(--weigh-btn-width);
+  flex: 0 0 var(--weigh-btn-width);
+}
+
+.kg {
+  font-weight: 700;
+  font-size: 22px;
+  opacity: 0.85;
+}
+
+.weightValue {
+  font-weight: 800;
+  font-size: 54px;
+  line-height: 1;
+}
+
+.block {
+  margin-top: 14px;
+}
+
+.label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.select {
+  width: 100%;
+  height: 54px;
+  border: 1px solid #111;
+  border-radius: 10px;
+  padding: 0 14px;
+  background: #fff;
+}
+
+.select:disabled {
+  opacity: 0.6;
+}
+
+/* יעד: שני כפתורים באותה שורה */
+.twoButtons {
+  display: flex;
+  gap: 12px;
+}
+
+.btnChoice {
+  flex: 1;
+  height: 56px;
+  border-radius: 12px;
+  border: 2px solid #cfd6e3;
+  background: #fff;
+  font-weight: 700;
+}
+
+.btnChoice.selected {
+  border-color: var(--green);
+  background: var(--green);
+  color: #fff;
+}
+
+.bottomActions {
+  margin-top: 18px;
+  display: flex;
+  justify-content: center;
+}
+
+/* אישור – אותו גודל כמו אחד מכפתורי היעד (לא 100% רוחב) */
+.btnConfirm {
+  width: calc(50% - 6px);
+  height: 56px;
+  border-radius: 12px;
+  border: 2px solid var(--green);
+  background: var(--green);
+  color: #fff;
+  font-weight: 700;
+}
+
+.btnConfirm:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.errorBar {
+  margin: 12px 0 6px 0;
+  border: 1px solid #ef4444;
+  background: #fff5f5;
+  color: #991b1b;
+  padding: 10px 12px;
+  border-radius: 10px;
+}
+
+.hint {
+  padding: 18px 0;
+  text-align: center;
+  opacity: 0.75;
+}
+
+.rtlField {
+  direction: rtl;
+}
+
+.rtlLabel {
+  text-align: right;
+}
+
+.rtlSelect {
+  direction: rtl;
+  text-align: right;
+  padding-left: 55px;
+}
+
+.successBar {
+  margin: 12px 0 6px 0;
+  border: 1px solid var(--green);
+  background: #f0fdf4;
+  color: #14532d;
+  padding: 10px 12px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: 700;
+}
+
+/* ✅ כפתור "שקול" */
+.btnWeigh {
+  width: var(--weigh-btn-width); /* ✅ חשוב בשביל שהמרכז יהיה באמת מרכז */
+  flex: 0 0 var(--weigh-btn-width);
+
+  height: 44px;
+  padding: 0 16px;
+  border-radius: 12px;
+  border: 2px solid #cfd6e3;
+  background: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btnWeigh:active {
+  transform: scale(0.98);
+}
+
+.btnWeigh:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
