@@ -7,7 +7,7 @@ The application does not replace the weighing infrastructure itself. It connects
 ## Main flow
 
 1. The operator requests a live weight reading from the existing weighing service.
-2. Tare, material group and source options are loaded from SQL Server.
+2. Tare, material group and scrap options are loaded from SQL Server.
 3. The operator selects the relevant values and destination.
 4. The server validates the selections, calculates the net weight and writes the result to SQL Server.
 
@@ -15,7 +15,7 @@ The application does not replace the weighing infrastructure itself. It connects
 
 - On-demand weight reading from an existing ASMX web service
 - Integration with an existing scale/controller on the local network
-- SQL Server configuration for tares, groups and material/source values
+- SQL Server configuration for tares, groups and scrap values
 - Net-weight calculation and server-side validation
 - Submission of completed weighing results to SQL Server
 - Hebrew RTL operator interface designed for tablet use
