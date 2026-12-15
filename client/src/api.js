@@ -4,37 +4,21 @@ const API_BASE = import.meta.env.VITE_API_URL || "http://localhost:4000";
 const MOCK_CONFIG = {
   tares: [
     { tareId: "00", tareName: "ללא טרה", tareWeight: 0 },
-    { tareId: "01", tareName: "כלוב", tareWeight: 120 },
-    { tareId: "02", tareName: "דולב", tareWeight: 95 },
-    { tareId: "03", tareName: "עץ", tareWeight: 80 },
-    { tareId: "04", tareName: "משטח פלסטיק", tareWeight: 35 },
+    { tareId: "01", tareName: "מיכל לדוגמה", tareWeight: 100 },
+    { tareId: "02", tareName: "משטח לדוגמה", tareWeight: 50 },
   ],
   groups: [
-    { groupId: "01", groupName: "מקרגל" },
-    { groupId: "02", groupName: "הקמה" },
-    { groupId: "03", groupName: "מכונות" },
-    { groupId: "04", groupName: "שונות" },
+    { groupId: "01", groupName: "קבוצה א" },
+    { groupId: "02", groupName: "קבוצה ב" },
   ],
   scrapByGroup: {
     "01": [
-      { scrapCode: "10", scrapName: "יציאה" },
-      { scrapCode: "11", scrapName: 'תוצ"ג' },
-      { scrapCode: "12", scrapName: "כניסה" },
+      { scrapCode: "A1", scrapName: "מקור לדוגמה 1" },
+      { scrapCode: "A2", scrapName: "מקור לדוגמה 2" },
     ],
     "02": [
-      { scrapCode: "20", scrapName: "יציאה" },
-      { scrapCode: "21", scrapName: 'תוצ"ג' },
-      { scrapCode: "22", scrapName: "כניסה" },
-    ],
-    "03": [
-      { scrapCode: "30", scrapName: "יציאה" },
-      { scrapCode: "31", scrapName: 'תוצ"ג' },
-      { scrapCode: "32", scrapName: "כניסה" },
-    ],
-    "04": [
-      { scrapCode: "40", scrapName: "יציאה" },
-      { scrapCode: "41", scrapName: 'תוצ"ג' },
-      { scrapCode: "42", scrapName: "כניסה" },
+      { scrapCode: "B1", scrapName: "מקור לדוגמה 1" },
+      { scrapCode: "B2", scrapName: "מקור לדוגמה 2" },
     ],
   },
 };

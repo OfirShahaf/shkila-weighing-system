@@ -29,8 +29,8 @@ app.use("/api", (req, res, next) => {
 // ✅ Shkila WebService (Gross Weight) - ON DEMAND
 // ===============================
 
-const SHKILA_ASMX_URL = "http://10.0.9.20:56775/ShkilaWS.asmx";
-const SCALE_IP = "10.0.7.162";
+const SHKILA_ASMX_URL = process.env.SHKILA_ASMX_URL;
+const SCALE_IP = process.env.SCALE_IP;
 
 // ===== fallback constant (לא משתמשים בו לשמירה/submit) =====
 const MOCK_GROSS_WEIGHT = 560;
@@ -56,6 +56,10 @@ function parseWeightOnly(raw) {
 
 // ✅ קריאה ל-ASMX כמו Invoke (HTTP POST form-urlencoded)
 async function callAsmx(methodName, ip) {
+  if (!SHKILA_ASMX_URL || !ip) {
+    throw new Error("Missing weighing service configuration");
+  }
+
   const url = `${SHKILA_ASMX_URL}/${methodName}`;
 
   const controller = new AbortController();
